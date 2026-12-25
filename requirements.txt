@@ -1,0 +1,17 @@
+
+flask
+pymupdf
+pdfplumber
+pandas
+numpy
+sentence-transformers
+faiss-cpu
+langchain
+langchain-community
+python-dotenv
+werkzeug
+groq
+Pillow
+pytesseract
+pytest
+ruff
